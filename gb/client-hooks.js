@@ -146,8 +146,8 @@
   }
 
   // ---- sound ----
-  // GameBull flow only: sound ON until the player chooses (their own default is OFF: niigata.js reads
-  // 'farming-sound'); their Stage-Clear Mode keeps their default. The GameBull mute and their own pause-menu toggle
+  // Sound ON until the player chooses (their own default is OFF: niigata.js reads 'farming-sound'), in both flows
+  // (their Stage-Clear Mode too since build 12: every game starts with sound). The GameBull mute and their own pause-menu toggle
   // (効果音) are the same switch: their `sound` and their key.
   function gameBullSoundDefault() {
     try { if (localStorage.getItem("farming-sound") === null) { sound = true; console.log("[NG-GB] Sound ON by default (no saved choice yet)."); } } catch (e) { /* private mode */ }
